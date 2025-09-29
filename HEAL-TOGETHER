@@ -1,0 +1,47 @@
+```jsx
+import { Card, CardContent } from "@/components/ui/card";
+import { Home, Activity, Bell } from "lucide-react";
+
+export default function HealTogether() {
+  return (
+    <div className="min-h-screen bg-white p-6">
+      {/* Header */}
+      <h1 className="text-2xl font-bold">HealTogether</h1>
+      <p className="text-lg mt-2">Welcome, Sarah</p>
+
+      {/* Family Activity */}
+      <Card className="mt-6 bg-green-50 rounded-2xl shadow-sm">
+        <CardContent className="p-4">
+          <div className="flex items-center space-x-3">
+            <Activity className="text-green-600" />
+            <p>Your family walked <span className="font-bold">7,000 steps</span> together yesterday</p>
+          </div>
+        </CardContent>
+      </Card>
+
+      {/* Today's Challenge */}
+      <Card className="mt-4 rounded-2xl shadow-sm">
+        <CardContent className="p-4">
+          <h2 className="font-semibold mb-2">Today's Challenge</h2>
+          <p>10 minutes of stretching after dinner</p>
+        </CardContent>
+      </Card>
+
+      {/* Reminders */}
+      <Card className="mt-4 rounded-2xl shadow-sm">
+        <CardContent className="p-4">
+          <h2 className="font-semibold mb-2">Reminders</h2>
+          <p>Kids' dentist appointment tomorrow at 3 PM</p>
+        </CardContent>
+      </Card>
+
+      {/* Bottom Nav */}
+      <div className="fixed bottom-0 left-0 w-full flex justify-around bg-gray-100 py-3 rounded-t-2xl shadow-md">
+        <Home className="text-gray-700" />
+        <Activity className="text-gray-700" />
+        <Bell className="text-gray-700" />
+      </div>
+    </div>
+  );
+}
+```
